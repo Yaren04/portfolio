@@ -1,0 +1,329 @@
+/* 
+    Yaren Esma Şahin Portfolio
+    Aesthetic: Clean Modern Tech (from visual references)
+*/
+
+:root {
+    /* --- Light Mode Tokens (Default) --- */
+    --bg-color: #fafafa;
+    --text-dark: #1e293b;
+    --text-grey: #64748b;
+    --text-light: #94a3b8;
+
+    --accent-pink: #f472b6;
+    --accent-dark: #0f172a;
+
+    --badge-blue: #2563eb;
+    --badge-red: #dc2626;
+
+    --cat-cyan: #06b6d4;
+    --cat-pink: #f472b6;
+    --cat-purple: #c084fc;
+
+    --nav-bg: rgba(250, 250, 250, 0.9);
+    --glass-card-bg: #fff;
+    --theme-btn-hover: #f1f5f9;
+
+    --border-radius: 20px;
+    --transition-speed: 0.3s;
+    --max-width: 1200px;
+}
+
+/* --- Dark Mode Tokens --- */
+body.dark-mode {
+    --bg-color: #0B1120;
+    --text-dark: #F8FAFC;
+    --text-grey: #94A3B8;
+    --text-light: #475569;
+
+    --accent-dark: #F8FAFC;
+    /* Buttons invert to white text on dark in dark mode? Or keep dark? Let's use vibrant pink for primary dark mode CTA if needed, but keeping text-dark as F8FAFC makes btn-dark background white and text dark navy. */
+
+    --nav-bg: rgba(11, 17, 32, 0.85);
+    --glass-card-bg: rgba(30, 41, 59, 0.7);
+    --theme-btn-hover: rgba(51, 65, 85, 0.8);
+}
+
+/* Fix button colors for dark mode context */
+body.dark-mode .btn-dark {
+    background-color: var(--accent-pink);
+    color: #fff;
+}
+
+body.dark-mode .btn-dark:hover {
+    background-color: #db2777;
+    /* darker pink */
+    box-shadow: 0 10px 20px rgba(244, 114, 182, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    /* Clean, modern sans font matching image */
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.25rem;
+}
+
+p {
+    color: var(--text-grey);
+    font-size: 1.05rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition-speed);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    padding: 5rem 0;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-dark {
+    background-color: var(--accent-dark);
+    color: #fff;
+}
+
+.btn-dark:hover {
+    background-color: #1e293b;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.15);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: #e2e8f0;
+    color: var(--text-dark);
+}
+
+.btn-outline:hover {
+    border-color: var(--text-dark);
+    background-color: var(--text-dark);
+    color: #fff;
+}
+
+/* --- Navigation --- */
+.nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.1);
+    padding: 1.25rem 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.logo .dot {
+    color: var(--accent-pink);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-weight: 600;
+    color: var(--text-grey);
+}
+
+.nav-links a:hover {
+    color: var(--text-dark);
+}
+
+.nav-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+}
+
+/* --- Theme Switcher Button --- */
+.theme-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    transition: background-color var(--transition-speed);
+}
+
+.theme-btn:hover {
+    background-color: var(--theme-btn-hover);
+}
+
+/* --- Infinity Marquee --- */
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background: var(--nav-bg);
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.1);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.1);
+    white-space: nowrap;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.marquee-content {
+    display: inline-flex;
+    align-items: center;
+    animation: scroll 25s linear infinite;
+    gap: 2rem;
+    padding-left: 2rem;
+}
+
+.marquee-container:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+.marquee-item {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-grey);
+    letter-spacing: 1px;
+}
+
+.marquee-dot {
+    color: var(--accent-pink);
+    font-size: 1.2rem;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+    /* Scrolls precisely half width assuming duplicate content */
+}
+
+/* --- Intersection Observer Reveal --- */
+.reveal-hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.165, 0.84, 0.44, 1), transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    padding-bottom: 0;
+    /* Flows into footer nicely */
+}
+
+.cta-card {
+    background: linear-gradient(135deg, rgba(244, 114, 182, 0.15), rgba(244, 114, 182, 0.05)), var(--glass-card-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 4rem 2rem;
+    text-align: center;
+    border: 1px solid rgba(244, 114, 182, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode .cta-card {
+    border-color: rgba(244, 114, 182, 0.1);
+}
+
+.cta-card h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    letter-spacing: -1px;
+}
+
+.cta-card p {
+    max-width: 600px;
+    margin: 0 auto 2.5rem auto;
+    font-size: 1.15rem;
+}

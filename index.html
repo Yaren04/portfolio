@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaren Esma Şahin | Portfolio</title>
+    <meta name="description"
+        content="Personal portfolio of Yaren Esma Şahin, a Computer Engineering Student specializing in AI Research, Backend, and Full-Stack development.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons (Phosphor Icons for a clean look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="hero-styles.css">
+    <link rel="stylesheet" href="experience-styles.css">
+    <link rel="stylesheet" href="projects-styles.css">
+    <link rel="stylesheet" href="skills-footer-styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container container">
+            <a href="#" class="logo">Yaren Esma<span class="dot">.</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+                <button id="theme-toggle" class="icon-btn theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="ph-bold ph-moon" id="theme-icon"></i>
+                </button>
+                <a href="mailto:yarensahinlft@gmail.com" class="btn btn-dark nav-btn">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="hero container">
+        <div class="hero-left">
+            <div class="badge hire-badge">
+                <span class="pulse-dot"></span> AVAILABLE FOR HIRE
+            </div>
+            <h1>Yaren Esma <span class="highlight">Şahin.</span></h1>
+            <h2>Computer Engineering Student |<br>AI Research & Full-Stack</h2>
+            <p class="bio">
+                Specializing in Computer Vision, Deep Learning, and Data Analytics. Hands-on experience in developing
+                AI-driven medical imaging solutions and real-time perception systems.
+            </p>
+            <div class="hero-buttons">
+                <!-- Links to #projects -->
+                <a href="#projects" class="btn btn-dark">View Projects <i class="ph-bold ph-arrow-right"></i></a>
+                <!-- Link to PDF Download -->
+                <a href="assets/Yaren_Esma_Sahin_Resume.pdf" class="btn btn-outline" download>Download CV</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL</span>
+                <i class="ph-bold ph-caret-down"></i>
+            </div>
+        </div>
+        <div class="hero-right">
+            <!-- Hero 3D Graphic -->
+            <div class="abstract-graphic">
+                <img src="assets/hero-3d.png" alt="Hero 3D Visual">
+            </div>
+            <!-- Floating Data Card -->
+            <div class="floating-card">
+                <div class="gpa-score">3.79</div>
+                <div class="gpa-text">
+                    <span class="title">GPA Score</span>
+                    <span class="value">High Honor</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Marquee -->
+    <div class="marquee-container reveal-hidden">
+        <div class="marquee-content">
+            <span class="marquee-item">Python</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">PyTorch</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Java</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Spring Boot</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">React</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Node.js</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Docker</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Flutter</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">PostgreSQL</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Prometheus</span>
+            <span class="marquee-dot">•</span>
+            <!-- Duplicate for infinite scroll -->
+            <span class="marquee-item">Python</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">PyTorch</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Java</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Spring Boot</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">React</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Node.js</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Docker</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Flutter</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">PostgreSQL</span>
+            <span class="marquee-dot">•</span>
+            <span class="marquee-item">Prometheus</span>
+            <span class="marquee-dot">•</span>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience container reveal-hidden">
+        <div class="section-header center">
+            <h2>Experience</h2>
+            <div class="heading-line"></div>
+        </div>
+        <div class="timeline">
+            <!-- Item 1 (Left) -->
+            <div class="timeline-item left">
+                <div class="timeline-card">
+                    <div class="card-header">
+                        <span class="company-badge turkcell">Turkcell</span>
+                        <span class="date"><i class="ph ph-calendar-blank"></i> Jan 2026 – Feb 2026</span>
+                    </div>
+                    <h3>Data Analysis Intern</h3>
+                    <p>Designed and implemented an end-to-end ETL pipeline for large-scale network performance data.
+                        Developed automated Python scripts for data cleaning and visualization, exploring Cloud
+                        Computing architectures for scalable analytics.</p>
+                    <div class="tags">
+                        <span>Python</span><span>ETL</span><span>Cloud Computing</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 (Right) -->
+            <div class="timeline-item right">
+                <div class="timeline-card">
+                    <div class="card-header">
+                        <span class="company-badge tubitak">TÜBİTAK 1002 Project</span>
+                        <span class="date"><i class="ph ph-calendar-blank"></i> Sep 2025 – Present</span>
+                    </div>
+                    <h3>Undergraduate Researcher</h3>
+                    <p>Conducting deep learning-based medical imaging research on COPD diagnosis. Building pipelines for
+                        DICOM to NIfTI preprocessing and utilizing TotalSegmentator for automated tissue analysis.</p>
+                    <div class="tags">
+                        <span>Deep Learning</span><span>Medical Imaging</span><span>PyTorch</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects container reveal-hidden">
+        <div class="projects-header">
+            <div>
+                <h2>Selected Works</h2>
+                <p>Showcasing innovation in healthcare, autonomous robotics, and embedded systems.</p>
+            </div>
+            <a href="https://github.com/Yaren04" target="_blank" class="github-link">View GitHub Profile <i
+                    class="ph-bold ph-arrow-up-right"></i></a>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Card 1 -->
+            <div class="project-wrap" data-tags="React, Node.js, Docker, Grafana">
+                <div class="project-img-container">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800&h=500"
+                        alt="Campus Navigation">
+                    <div class="img-actions">
+                        <a href="https://github.com" target="_blank" class="icon-btn" aria-label="GitHub"><i
+                                class="ph-bold ph-github-logo"></i></a>
+                        <a href="#" class="icon-btn" aria-label="Live Demo"><i
+                                class="ph-bold ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="category cat-cyan">FULL STACK WEB APP</span>
+                    <h3>Campus Navigation System</h3>
+                    <p>A scalable full-stack navigation platform using Node.js and React, featuring interactive map
+                        visualizations and containerized with Docker. Integrated Prometheus and Grafana.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="project-wrap" data-tags="Java, Spring Boot, Flutter, PostgreSQL">
+                <div class="project-img-container">
+                    <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&q=80&w=800&h=500"
+                        alt="Drone Tracking">
+                    <div class="img-actions">
+                        <a href="https://github.com" target="_blank" class="icon-btn" aria-label="GitHub"><i
+                                class="ph-bold ph-github-logo"></i></a>
+                        <a href="#" class="icon-btn" aria-label="Live Demo"><i
+                                class="ph-bold ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="category cat-pink">MOBILE & BACKEND</span>
+                    <h3>Vehicle Tracking System</h3>
+                    <p>Secure backend infrastructure using Spring Boot with a Flutter cross-platform mobile app.
+                        Implemented RBAC/JWT authentication and migrated from JDBC to Spring Data JPA.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="project-wrap" data-tags="Python, PyTorch, TotalSegmentator, NIFTI">
+                <div class="project-img-container">
+                    <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=800&h=500"
+                        alt="Medical Scans">
+                    <div class="img-actions">
+                        <a href="https://github.com" target="_blank" class="icon-btn" aria-label="GitHub"><i
+                                class="ph-bold ph-github-logo"></i></a>
+                        <a href="#" class="icon-btn" aria-label="Live Demo"><i
+                                class="ph-bold ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="category cat-purple">MEDICAL RESEARCH</span>
+                    <h3>COPD Diagnosis AI</h3>
+                    <p>Deep learning model for quantitative lung CT analysis. Preprocesses DICOM to NIfTI and uses
+                        TotalSegmentator for tissue analysis.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 (New) -->
+            <div class="project-wrap" data-tags="iBeacon, BLE, Flutter, Algorithms">
+                <div class="project-img-container">
+                    <!-- Tech/Bluetooth abstract placeholder image -->
+                    <img src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&q=80&w=800&h=500"
+                        alt="iBeacon Navigation">
+                    <div class="img-actions">
+                        <a href="https://github.com" target="_blank" class="icon-btn" aria-label="GitHub"><i
+                                class="ph-bold ph-github-logo"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="category cat-cyan">MOBILE & IOT</span>
+                    <h3>iBeacon Indoor Navigation</h3>
+                    <p>A real-time indoor positioning and navigation system utilizing Bluetooth Low Energy (BLE)
+                        iBeacons. Implemented RSSI signal processing and trilateration algorithms to provide accurate
+                        indoor routing for mobile users.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section container reveal-hidden">
+        <div class="cta-card glass-panel">
+            <h2>Let's build something amazing together.</h2>
+            <p>Whether it's AI-driven medical solutions, autonomous systems, or scalable backends, I'm always open to
+                discussing new ideas.</p>
+            <a href="mailto:yarensahinlft@gmail.com" class="btn btn-dark">Say Hello <i
+                    class="ph-bold ph-paper-plane-tilt"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer container reveal-hidden">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Yaren Esma Şahin</h3>
+                <p>Computer Engineering Student | Izmir, Turkey</p>
+            </div>
+            <div class="footer-links">
+                <!-- Updated with real placeholder domains -->
+                <a href="https://www.linkedin.com/in/yaren-esma-%C5%9Fahin-95a98a279/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/Yaren04" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:yarensahinlft@gmail.com">Email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Yaren Esma Şahin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal Overlay -->
+    <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="close-modal-btn" aria-label="Close modal"><i class="ph-bold ph-x"></i></button>
+            <img src="" id="modalImg" class="modal-img" alt="Project Image">
+            <div class="modal-body">
+                <span class="modal-category" id="modalCategory"></span>
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="modal-tags" id="modalTags">
+                    <!-- Tags will be dynamically populated -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
